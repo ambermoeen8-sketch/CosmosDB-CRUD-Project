@@ -1,0 +1,188 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f3f6fb;
+  color: #1e293b;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.header {
+  background: linear-gradient(135deg, #142b55, #2563a6);
+  color: white;
+  padding: 35px 20px;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  color: #dbeafe;
+  font-size: 15px;
+}
+
+.container {
+  max-width: 1150px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+.form-card,
+.table-card {
+  background: white;
+  padding: 28px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06);
+}
+
+.form-card h2,
+.table-card h2 {
+  margin-bottom: 22px;
+  color: #17365f;
+}
+
+form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+form input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 14px;
+  outline: none;
+}
+
+form input:focus {
+  border-color: #2563eb;
+}
+
+form input:disabled {
+  background: #e2e8f0;
+  cursor: not-allowed;
+}
+
+form small {
+  grid-column: 1 / -1;
+  color: #64748b;
+}
+
+button {
+  border: none;
+  border-radius: 7px;
+  padding: 11px 17px;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+form button {
+  grid-column: 1 / -1;
+}
+
+form .cancel {
+  background: #64748b;
+}
+
+.message {
+  margin-top: 18px;
+  color: #166534;
+  font-weight: 600;
+}
+
+.table-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.table-heading button {
+  margin-bottom: 20px;
+  background: #0f766e;
+}
+
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+th,
+td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 14px;
+}
+
+th {
+  background: #eff6ff;
+  color: #17365f;
+}
+
+.edit {
+  background: #0f766e;
+  margin-right: 7px;
+}
+
+.delete {
+  background: #dc2626;
+}
+
+.empty {
+  text-align: center;
+  padding: 25px;
+  color: #64748b;
+}
+
+@media (max-width: 650px) {
+  .header h1 {
+    font-size: 23px;
+  }
+
+  .container {
+    padding: 0 12px;
+  }
+
+  .form-card,
+  .table-card {
+    padding: 18px;
+  }
+
+  form {
+    grid-template-columns: 1fr;
+  }
+}
